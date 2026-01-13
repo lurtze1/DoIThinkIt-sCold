@@ -1,4 +1,5 @@
-# Is-It-Cold
+# DoIThinkIt-sCold
+Based purely on my subjective opinion as my myself
 
 This project is bootstrapped by [aurelia/new](https://github.com/aurelia/new).
 
@@ -18,4 +19,5 @@ This project is bootstrapped by [aurelia/new](https://github.com/aurelia/new).
 Run unit tests in watch mode.
 
     npm run test:watch
+
 
